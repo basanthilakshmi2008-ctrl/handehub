@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HandiHub</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#F8F6F1;
+color:#2D5A4A;
+}
+
+header{
+background:white;
+padding:18px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.logo{
+font-size:34px;
+font-weight:bold;
+}
+
+nav{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+}
+
+nav button{
+padding:12px 18px;
+border:none;
+background:#E7DFC6;
+border-radius:14px;
+cursor:pointer;
+}
+
+.page{
+display:none;
+padding:50px;
+}
+
+.active{
+display:block;
+}
+
+.hero{
+text-align:center;
+}
+
+.hero img{
+width:850px;
+max-width:100%;
+border-radius:30px;
+margin-top:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:22px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+}
+
+.buy{
+margin-top:15px;
+padding:14px;
+width:100%;
+border:none;
+background:#2D5A4A;
+color:white;
+border-radius:12px;
+}
+
+.sectiontitle{
+font-size:38px;
+margin-bottom:20px;
+}
+
+.offer{
+background:#2D5A4A;
+color:white;
+padding:25px;
+border-radius:20px;
+}
+
+footer{
+padding:40px;
+text-align:center;
+background:#2D5A4A;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+HandiHub
+</div>
+
+<nav>
+
+<button onclick="show('home')">Home</button>
+<button onclick="show('trending')">Trending</button>
+<button onclick="show('coupons')">Coupons</button>
+<button onclick="show('new')">New Arrivals</button>
+<button onclick="show('best')">Best Sellers</button>
+<button onclick="show('eco')">Eco Products</button>
+<button onclick="show('seller')">Seller Stores</button>
+<button onclick="show('contact')">Contact</button>
+
+</nav>
+
+</header>
+
+<!-- HOME -->
+
+<div id="home" class="page active">
+
+<div class="hero">
+
+<h1>Shop With Purpose</h1>
+
+<br>
+
+<p>
+Empowering communities through ethical and sustainable shopping.
+</p>
+
+<br>
+
+<img src="https://images.unsplash.com/photo-1517705008128-361805f42e86">
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36">
+<h3>Wooden Artisan Lamp</h3>
+<h2>₹2499</h2>
+<button class="buy">Add To Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6">
+<h3>Ceramic Pottery Vase</h3>
+<h2>₹1899</h2>
+<button class="buy">Add To Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1603199506016-b9a594b593c0">
+<h3>Handwoven Basket</h3>
+<h2>₹1299</h2>
+<button class="buy">Add To Cart</button>
+</div>
+
+</div>
+
+</div>
+
+<!-- TRENDING -->
+
+<div id="trending" class="page">
+
+<h1 class="sectiontitle">
+Trending Products
+</h1>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1549187774-b4e9b0445b41">
+<h3>Trending Mug</h3>
+<h2>₹799</h2>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1493666438817-866a91353ca9">
+<h3>Luxury Decor</h3>
+<h2>₹2799</h2>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+<h3>Modern Lamp</h3>
+<h2>₹1899</h2>
+</div>
+
+</div>
+
+</div>
+
+<!-- COUPONS -->
+
+<div id="coupons" class="page">
+
+<h1 class="sectiontitle">
+
+Coupons & Offers
+
+</h1>
+
+<div class="grid">
+
+<div class="offer">
+WELCOME20<br><br>
+20% OFF
+</div>
+
+<div class="offer">
+HANDI15<br><br>
+15% OFF
+</div>
+
+<div class="offer">
+NEWBUYER30<br><br>
+30% OFF
+</div>
+
+</div>
+
+</div>
+
+<!-- NEW -->
+
+<div id="new" class="page">
+
+<h1 class="sectiontitle">
+
+New Arrivals
+
+</h1>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b">
+
+<h3>
+
+Handmade Decor
+
+</h3>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85">
+
+<h3>
+
+Eco Collection
+
+</h3>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- BEST -->
+
+<div id="best" class="page">
+
+<h1 class="sectiontitle">
+
+Best Sellers
+
+</h1>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1493666438817-866a91353ca9">
+
+<h3>
+
+Luxury Home Decor
+
+</h3>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1549187774-b4e9b0445b41">
+
+<h3>
+
+Ceramic Collection
+
+</h3>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ECO -->
+
+<div id="eco" class="page">
+
+<h1 class="sectiontitle">
+
+Eco Products
+
+</h1>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+
+<h3>
+
+Eco Lighting
+
+</h3>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85">
+
+<h3>
+
+Reusable Collection
+
+</h3>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6">
+
+<h3>
+
+Eco Vase
+
+</h3>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- SELLER -->
+
+<div id="seller" class="page">
+
+<h1 class="sectiontitle">
+
+Seller Stores
+
+</h1>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>
+
+Artisan Studio
+
+</h2>
+
+★★★★★
+
+<br><br>
+
+120 Products
+
+</div>
+
+<div class="card">
+
+<h2>
+
+Village Crafts
+
+</h2>
+
+★★★★★
+
+<br><br>
+
+98 Products
+
+</div>
+
+<div class="card">
+
+<h2>
+
+Eco Makers
+
+</h2>
+
+★★★★★
+
+<br><br>
+
+74 Products
+
+</div>
+
+</div>
+
+</div>
+
+<!-- CONTACT -->
+
+<div id="contact" class="page">
+
+<h1 class="sectiontitle">
+
+Contact
+
+</h1>
+
+<div class="card">
+
+Email:
+support@handihub.com
+
+<br><br>
+
+Seller Email:
+seller@handihub.com
+
+<br><br>
+
+Location:
+Vijayawada
+
+<br><br>
+
+Phone:
++91 9876543210
+
+</div>
+
+</div>
+
+<footer>
+
+HandiHub © 2026
+
+</footer>
+
+<script>
+
+function show(id){
+
+document
+.querySelectorAll(".page")
+.forEach(
+x=>x.classList.remove("active")
+);
+
+document
+.getElementById(id)
+.classList.add("active");
+
+}
+
+</script>
+
+</body>
+</html>
